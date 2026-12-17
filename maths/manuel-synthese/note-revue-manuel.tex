@@ -1,0 +1,60 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage[french]{babel}
+\usepackage{mathpazo}\usepackage[margin=2.2cm]{geometry}\usepackage{booktabs}\usepackage{enumitem}
+\title{Revue pédagogique du Manuel de synthèse (M99)}\author{Bibliothèque de cours --- décembre 2026}\date{17 décembre 2026}
+\begin{document}\maketitle
+\section*{Ce qui a été fait}
+Les treize chapitres du Manuel de synthèse ont été relus en entier. Le contenu
+mathématique existant n'a pas été modifié : aucune erreur n'y a été trouvée.
+L'effort a porté sur ce qui manquait le plus, à savoir les \emph{intuitions avant les
+énoncés}, les \emph{exemples calculés} et les \emph{schémas}. Le manuel comptait déjà
+43 encadrés de contre-exemples et 32 pièges ; il en manquait beaucoup moins
+que d'intuitions (14) et de figures (37).
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}\toprule
+& \textbf{Avant} & \textbf{Ajouts} & \textbf{Après}\\\midrule
+Encadrés « Intuition » & 14 & 70 & 84\\
+Exemples calculés & 26 & 52 & 78\\
+Figures (TikZ / pgfplots) & 37 & 52 & 89\\
+Contre-exemples (encadrés) & 43 & 1 & 44\\
+Pages du manuel & 130 & --- & 162\\\bottomrule
+\end{tabular}
+\end{center}
+Beaucoup d'exemples ajoutés contiennent aussi un contre-exemple (par exemple la non-fermeture
+des matrices diagonalisables, l'instabilité de LU sans pivot, les cas exclus du théorème
+ergodique, $\delta$ qui n'est pas une fonction).
+
+\section*{Principes suivis}
+\begin{itemize}[nosep]
+\item Une intuition en tête de presque chaque section, avant le premier énoncé.
+\item Des exemples numériques entièrement vérifiés (tous les calculs ont été refaits).
+\item Des figures non flottantes, aux couleurs de la charte, appelées dans le texte.
+\item Aucun énoncé, aucune démonstration ni aucun renvoi existant n'a été modifié.
+\end{itemize}
+
+\section*{Ajouts par chapitre (figures et exemples principaux)}
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Algèbre linéaire} : schéma noyau/image, déterminant comme aire, directions propres,
+chaînes de Jordan ; pivot commenté, lire Jordan sur les rangs, trois exponentielles.
+\item \textbf{Groupes} : classes de $\mathfrak S_3$, orbites de $D_4$ ; rotations du cube comptées de trois façons, Sylow de $\mathfrak S_4$.
+\item \textbf{Anneaux, corps} : horloge du lemme chinois, Gauss--Lucas, correspondance de Galois de $\mathbb Q(\sqrt2,\sqrt3)$ ; Euclide étendu, degré d'une tour, $\mathbb F_8^\times$.
+\item \textbf{Formes quadratiques} : Gram--Schmidt, ellipse et axes propres, SVD d'un cisaillement ; réduction de Gauss contrôlée par Jacobi, polynômes de Legendre.
+\item \textbf{Géométrie} : convexes, symétrie glissée, points de fuite, tangente à une ellipse ; coordonnées barycentriques, similitudes.
+\item \textbf{Analyse réelle} : toile d'araignée, accroissements finis, Taylor de $\sin$, sommes de Darboux, comparaison série--intégrale, convergence non uniforme de $x^n$.
+\item \textbf{Analyse complexe} : disque de convergence, indice d'un lacet, conformité de $z^2$, transformation de Cayley ; Laurent selon la couronne.
+\item \textbf{Topologie} : boules $\ell^p$, projection sur un convexe ; $\cos x=x$ par Picard.
+\item \textbf{Calcul différentiel} : zoom sur la différentielle, fonctions implicites, multiplicateurs de Lagrange, champ de pentes ; aire de l'ellipse par Green.
+\item \textbf{Intégration} : Riemann contre Lebesgue, masse qui fuit, polaires, Gibbs, dilatation de la gaussienne.
+\item \textbf{Probabilités} : arbre du test médical, fonction de répartition mixte, Galton--Watson, ellipses gaussiennes, Moivre--Laplace, chaîne à deux états, vingt intervalles de confiance ; taille d'un sondage (Tchebychev, Hoeffding, TCL).
+\item \textbf{Distributions} : fonctions plateau, formule des sauts, cône d'avenir, noyau de Dirichlet ; échelle de régularité de Sobolev ($\delta$, indicatrice, triangle).
+\item \textbf{Méthodes numériques} : système mal conditionné, zigzag du gradient, disques de Gershgorin, Euler sur l'oscillateur ; LU à la main, Romberg, une TFD à la main.
+\end{enumerate}
+
+\section*{Fichiers}
+\begin{itemize}[nosep]
+\item \texttt{manuel-synthese-enrichi.tex/.pdf} : le manuel seul (162 p.).
+\item \texttt{memoire-2026-12-manuel-enrichi.tex/.pdf} : l'édition reliée complète, avec le
+manuel enrichi à la place de l'ancien ; c'est la nouvelle version de référence.
+\end{itemize}
+\end{document}
